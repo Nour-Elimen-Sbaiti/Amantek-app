@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Amber circle -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M60,4 a56,56 0 1,0 0.001,0 Z"/>
+
+    <!-- Magnifying glass circle -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:pathData="M54,48 a18,18 0 1,0 0.001,0 Z"/>
+
+    <!-- Magnifying glass handle -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M67,61 L80,74"/>
+
+</vector>

@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">AmantekApp</string>
+    <string name="amantek">Amanetek</string>
+    <string name="campus_lost_found">Campus Lost &amp; Found</string>
+    <string name="inbox_icon">💬</string>
+    <string name="profile_icon">👤</string>
+    <string name="logout">Out</string>
+    <string name="search_hint">Search items, locations...</string>
+    <string name="filter_all">All</string>
+    <string name="filter_lost">Lost</string>
+    <string name="filter_found">Found</string>
+    <string name="add_post_desc">Add Post</string>
+
+    <string name="change_image">Change Image ✅</string>
+    <string name="submitting">Submitting...</string>
+    <string name="submit_report">Submit Report</string>
+    <string name="add_photo">📷 Add Photo</string>
+
+    <string name="status_accepted">✅ ACCEPTED</string>
+    <string name="status_declined">❌ DECLINED</string>
+    <string name="status_pending">⏳ PENDING</string>
+    <string name="loading">Loading...</string>
+    <string name="unknown_user">Unknown</string>
+    <string name="claim_accepted_msg">✅ Claim accepted!</string>
+    <string name="claim_declined_msg">❌ Claim declined</string>
+    <string name="failed_update_claim">Failed to update claim</string>
+
+    <string name="badge_lost">LOST</string>
+    <string name="badge_found">FOUND</string>
+    <string name="btn_found_this">📩 I Found This!</string>
+    <string name="btn_mine">📩 This Is Mine!</string>
+    <string name="updating">Updating...</string>
+    <string name="resolved_success">✅ Resolved!</string>
+    <string name="mark_as_resolved">✅ Mark as Resolved</string>
+    <string name="marked_resolved_msg">Marked as resolved ✅</string>
+    <string name="failed_update">Failed to update</string>
+</resources>

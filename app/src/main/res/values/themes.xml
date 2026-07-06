@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.AmantekApp" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:statusBarColor">#F59E0B</item>
+        <item name="android:textColorHint">#64748B</item>
+        <item name="colorOnSurface">#0F172A</item>
+        <item name="colorOnBackground">#0F172A</item>
+    </style>
+    <style name="Theme.AmantekApp" parent="Base.Theme.AmantekApp" />
+</resources>
